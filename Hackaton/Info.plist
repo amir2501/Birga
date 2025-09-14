@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Calendar permission -->
+    <key>NSCalendarsUsageDescription</key>
+    <string>We use your calendar to save event reminders.</string>
+
+    <!-- Face ID permission -->
+    <key>NSFaceIDUsageDescription</key>
+    <string>We use Face ID to secure your login and identity.</string>
+
+    <!-- For opening other apps like UzumBank -->
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>uzumbank</string>
+    </array>
+</dict>
+</plist>
